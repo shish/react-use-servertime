@@ -46,7 +46,7 @@
     "demo": "vite",
     "format": "biome format --write .",
     "lint": "biome lint .",
-    "check": "biome check --write .",
+    "check": "npx biome ci . && npm run build",
     "build": "tsdown",
     "check-git-clean": "test $(git rev-parse --abbrev-ref HEAD) = main || (echo 'please checkout the main branch to make a release!' >&2 && exit 1) && test -z \"$(git status --porcelain)\" || (echo 'please commit your changes before making a release!' >&2 && exit 1)",
     "prepare": "npm run build",
